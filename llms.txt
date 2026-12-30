@@ -1,0 +1,8 @@
+# How long does it take to see a boundary memory?
+
+Prepare an excitation at the left end of a spin chain and look for its return. Changing only the field at the opposite end can move the infinite-time mean return from **at most one half to above 95%**. Even a controller with unlimited laboratory memory and arbitrary interventions on the first spin needs exponential evolution time to distinguish the chains.
+
+Begin with README.md. Use science/results.md for hypotheses, resource accounting and statements.
+Read science/driven-end.md for why endpoint control cannot accelerate the test. Keep the assumptions in science/results.md with any quotation of the result.
+For study follow learning/README.md through M01–M30. Check prior work in references/README.md.
+Use verification/README.md to interpret verification/check.py. Finite examples test mechanisms and conventions.
